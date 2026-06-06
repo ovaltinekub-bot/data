@@ -1,0 +1,53 @@
+{
+  "..\\node_modules\\next\\dist\\client\\index.js -> ../pages/_app": {
+    "id": 45139,
+    "files": [
+      "static/chunks/5139.e4ff9cc3669129ed.js"
+    ]
+  },
+  "..\\node_modules\\next\\dist\\client\\index.js -> ../pages/_error": {
+    "id": 31646,
+    "files": [
+      "static/chunks/1646.a93085a0445ba909.js"
+    ]
+  },
+  "components\\map\\community-map.tsx -> leaflet": {
+    "id": 55027,
+    "files": [
+      "static/chunks/d0deef33.59194872e4111dca.js"
+    ]
+  },
+  "components\\map\\community-map.tsx -> leaflet.heat": {
+    "id": 36567,
+    "files": [
+      "static/chunks/6567.61a9fb1271d97881.js"
+    ]
+  },
+  "components\\map\\community-map.tsx -> leaflet.markercluster": {
+    "id": 56955,
+    "files": [
+      "static/chunks/6955.a0f58070a53583d0.js"
+    ]
+  },
+  "components\\map\\community-map.tsx -> leaflet.markercluster/dist/MarkerCluster.Default.css": {
+    "id": 46031,
+    "files": [
+      "static/css/c8981de53f5b9992.css",
+      "static/chunks/6031.38c3a8255b745daa.js"
+    ]
+  },
+  "components\\map\\community-map.tsx -> leaflet.markercluster/dist/MarkerCluster.css": {
+    "id": 48670,
+    "files": [
+      "static/css/33321c64e6f5c8dd.css",
+      "static/chunks/8670.a9bf6837c4b6b462.js"
+    ]
+  },
+  "components\\map\\community-map.tsx -> leaflet/dist/leaflet.css": {
+    "id": 35603,
+    "files": [
+      "static/css/55693049b062c6a3.css",
+      "static/chunks/5603.6370b4db4c52ec4e.js"
+    ]
+  }
+}
